@@ -10,4 +10,4 @@ if not continuum:
     continuum = poser.DialogSimple.YesNo(errors + 'Do you want to continue?') == 1
 
 if continuum:
-    poser.ExecFile('render_then_hibernate.py')
+    poser.ExecFile('Runtime:Python:poserScripts:MAHDI:render_then_hibernate.py')

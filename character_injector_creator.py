@@ -1287,7 +1287,7 @@ if figure.Name() != '{character_name.upper()}':
 
 def write_python_script_footer(dossier_path: str) -> None:
     global py3
-    print(f"""    poser.ExecFile('../MAHDI/figure_remove_empty_daz_params_silent.py')
+    print(f"""    poser.ExecFile('Runtime:Python:poserScripts:MAHDI:figure_remove_empty_daz_params_silent.py')
     mahdi_scripts_dir = r'C:\\Users\\Mahdi\\OneDrive\\Runtime\\Python\\poserScripts\\MAHDI'
 
     spec = importlib.util.spec_from_file_location(

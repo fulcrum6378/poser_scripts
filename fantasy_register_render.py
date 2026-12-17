@@ -49,7 +49,8 @@ if continuum:
                 os.path.getsize(os.path.join(renderers[0]['RenderCache'], file)) > 104_857_600:  # 100 MB
             have_laptop_render = True
     if have_laptop_render:
-        if poser.DialogSimple.YesNo('Is it rendered in this device?') == 1:
+        if not os.path.isdir(renderers[1]['RenderCache']) or \
+                poser.DialogSimple.YesNo('Is it rendered in this device?') == 1:
             renderer = 0
     if not os.path.isdir(renderers[renderer]['RenderCache']):
         poser.DialogSimple.MessageBox(renderers[renderer]['ComputerName'] + ' is unavailable.')
